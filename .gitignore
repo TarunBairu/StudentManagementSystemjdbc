@@ -1,0 +1,15 @@
+# Java compiled files
+*.class
+bin/
+target/
+
+# Eclipse settings
+.settings/
+
+# Sensitive files
+.env
+*.properties
+
+# Operating system
+.DS_Store
+Thumbs.db
